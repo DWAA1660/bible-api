@@ -5647,6 +5647,7 @@ export const ApiSpurgeonSermonsSchema = z.object({
     id: z.literal('spurgeon-sermons'),
     title: z.string(),
     catalogUrl: z.url(),
+    languagesUrl: z.url(),
 });
 
 /** Links to the separately hosted collection without importing its content. */
@@ -5656,6 +5657,8 @@ export function spurgeonSermonsFile(pathPrefix = ''): OutputFile {
         title: 'Spurgeon Sermons',
         catalogUrl:
             'https://audio.bible.helloao.org/api/c/spurgeon-sermons/index.json',
+        languagesUrl:
+            'https://audio.bible.helloao.org/api/c/spurgeon-sermons/languages/index.json',
     };
     return jsonFile(`${pathPrefix}${spurgeonSermonsPath}`, resource);
 }

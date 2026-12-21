@@ -4482,14 +4482,18 @@ public struct GetSpurgeonSermonsResponse: Codable, Hashable, Sendable {
 
     public var catalogUrl: String
 
+    public var languagesUrl: String
+
     public init(
         id: String = "spurgeon-sermons",
         title: String,
-        catalogUrl: String
+        catalogUrl: String,
+        languagesUrl: String
     ) {
         self.id = id
         self.title = title
         self.catalogUrl = catalogUrl
+        self.languagesUrl = languagesUrl
     }
 }
 

@@ -45,6 +45,8 @@ it('publishes the sermon catalog link once for a complete API export', async () 
         title: 'Spurgeon Sermons',
         catalogUrl:
             'https://audio.bible.helloao.org/api/c/spurgeon-sermons/index.json',
+        languagesUrl:
+            'https://audio.bible.helloao.org/api/c/spurgeon-sermons/languages/index.json',
     });
 });
 

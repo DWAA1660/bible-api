@@ -4,7 +4,7 @@
 import Foundation
 
 extension FreeUseBibleAPI {
-    /// Get the catalog URL for Spurgeon’s sermons and audio.
+    /// Get the catalog URLs for Spurgeon’s sermons, their audio, and their translations.
     ///
     /// `GET /api/spurgeon-sermons.json`
     ///

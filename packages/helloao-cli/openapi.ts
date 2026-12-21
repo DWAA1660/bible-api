@@ -121,7 +121,7 @@ export function createFreeUseBibleApiOpenApiDocument(): any {
                 get: {
                     operationId: 'getSpurgeonSermons',
                     description:
-                        'Get the catalog URL for Spurgeon’s sermons and audio.',
+                        'Get the catalog URLs for Spurgeon’s sermons, their audio, and their translations.',
                     responses: {
                         '200': {
                             description: '200 OK',
